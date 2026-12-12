@@ -1,0 +1,301 @@
+2026-12-12T16:55:45+00:00
+34026327be08f47edbb6552d6be4bce7b739fab4317e64dbcbfc4cc852ed459b  /home/phanthihau/qownnotes-acceptance-26DvZqTf/build/QOwnNotes
+3267a5a86b99e6883b09a0e63f99a63878ca5a83c7a13cfdbb391c12ce91b513  /home/phanthihau/qownnotes-acceptance-26DvZqTf/candidate.patch
+make: Entering directory '/home/phanthihau/qownnotes-acceptance-26DvZqTf/build'
+/usr/lib/qt5/bin/qmake -install qinstall -exe QOwnNotes /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/bin/QOwnNotes
+strip /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/bin/QOwnNotes
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/PBE.QOwnNotes.desktop /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/applications/PBE.QOwnNotes.desktop
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_ar.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_ar.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_bg.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_bg.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_bn.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_bn.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_bs.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_bs.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_ca.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_ca.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_ceb.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_ceb.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_cs.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_cs.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_da.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_da.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_de.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_de.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_el.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_el.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_en.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_en.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_es.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_es.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_et.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_et.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_eu.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_eu.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_fa.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_fa.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_fi.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_fi.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_fil.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_fil.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_fr.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_fr.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_ga.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_ga.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_gl.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_gl.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_ha.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_ha.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_he.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_he.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_hi.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_hi.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_hil.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_hil.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_hr.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_hr.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_hu.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_hu.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_id.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_id.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_is.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_is.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_it.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_it.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_ja.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_ja.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_km.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_km.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_ko.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_ko.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_ku.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_ku.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_lt.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_lt.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_lv.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_lv.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_mi.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_mi.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_mk.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_mk.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_ms.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_ms.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_nl.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_nl.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_no.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_no.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_pa.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_pa.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_pl.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_pl.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_pt_BR.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_pt_BR.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_pt_PT.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_pt_PT.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_ro.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_ro.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_ru.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_ru.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_si.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_si.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_sk.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_sk.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_sl.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_sl.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_sn.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_sn.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_sq.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_sq.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_sr.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_sr.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_sv.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_sv.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_th.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_th.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_tl.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_tl.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_tr.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_tr.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_uk.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_uk.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_ur.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_ur.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_uz.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_uz.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_xh.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_xh.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_yi.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_yi.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_zh_CN.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_zh_CN.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_zh_TW.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_zh_TW.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/languages/QOwnNotes_zu.qm /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/qt5/translations/QOwnNotes_zu.qm
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/images/icons/128x128 /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/icons/hicolor/128x128
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/images/icons/16x16 /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/icons/hicolor/16x16
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/images/icons/24x24 /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/icons/hicolor/24x24
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/images/icons/256x256 /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/icons/hicolor/256x256
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/images/icons/32x32 /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/icons/hicolor/32x32
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/images/icons/48x48 /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/icons/hicolor/48x48
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/images/icons/512x512 /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/icons/hicolor/512x512
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/images/icons/64x64 /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/icons/hicolor/64x64
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/images/icons/96x96 /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/icons/hicolor/96x96
+/usr/lib/qt5/bin/qmake -install qinstall /home/phanthihau/qownnotes-acceptance-26DvZqTf/source/src/images/icons/scalable /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/stage/usr/share/icons/hicolor/scalable
+make: Leaving directory '/home/phanthihau/qownnotes-acceptance-26DvZqTf/build'
+dpkg-deb: building package 'qownnotes-team' in '/home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/output/qownnotes-team_24.12.7+team3_amd64.deb'.
+ new Debian package, version 2.0.
+ size 4434860 bytes: control archive=632 bytes.
+     830 bytes,    13 lines      control              
+ Package: qownnotes-team
+ Version: 24.12.7+team3
+ Section: editors
+ Priority: optional
+ Architecture: amd64
+ Maintainer: QOwnNotes Team
+ Depends: libaspell15 (>= 0.60.8), libc6 (>= 2.29), libgcc-s1 (>= 3.0), libqt5core5a (>= 5.12.2), libqt5gui5 (>= 5.12.2) | libqt5gui5-gles (>= 5.12.2), libqt5network5 (>= 5.0.2), libqt5printsupport5 (>= 5.0.2), libqt5qml5 (>= 5.0.2), libqt5sql5 (>= 5.0.2), libqt5websockets5 (>= 5.6.0), libqt5widgets5 (>= 5.12.2), libqt5x11extras5 (>= 5.6.0), libqt5xml5 (>= 5.0.2), libstdc++6 (>= 9), libx11-6, libqt5sql5-sqlite, libqt5svg5, openssl
+ Conflicts: qownnotes
+ Replaces: qownnotes
+ Homepage: https://github.com/PhanHau06/QOwnNotes-Team
+ Description: QOwnNotes Team customized Markdown note-taking application
+  Based on QOwnNotes 24.12.7.
+  Includes note statistics, reading-time estimates and note templates.
+
+Da tao goi: /home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/output/qownnotes-team_24.12.7+team3_amd64.deb
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/bin/
+-rwxr-xr-x root/root   8663432 2026-12-12 23:55 ./usr/bin/QOwnNotes
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/applications/
+-rw-r--r-- root/root       798 2026-11-17 12:28 ./usr/share/applications/PBE.QOwnNotes.desktop
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/doc/
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/
+-rw-rw-r-- root/root     18027 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/LICENSE
+-rw-rw-r-- root/root       359 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/PROJECT_ORIGIN.md
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/botan/
+-rw-rw-r-- root/root      1311 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/botan/license.txt
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/fakevim/
+-rw-rw-r-- root/root     26434 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/fakevim/LICENSE.LGPL
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/md4c/
+-rw-rw-r-- root/root      1096 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/md4c/LICENSE.md
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/md4c/test/
+-rw-rw-r-- root/root      2792 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/md4c/test/LICENSE.md
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/piwiktracker/
+-rw-rw-r-- root/root      1114 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/piwiktracker/LICENSE
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/qdarkstyle/
+-rw-rw-r-- root/root      1091 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/qdarkstyle/COPYING
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/qhotkey/
+-rw-rw-r-- root/root      1475 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/qhotkey/LICENSE
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/qkeysequencewidget/
+-rw-rw-r-- root/root      1523 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/qkeysequencewidget/LICENSE.BSD
+-rw-rw-r-- root/root     35149 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/qkeysequencewidget/LICENSE.GPLv3
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/qkeysequencewidget/doc/
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/qkeysequencewidget/doc/html/
+-rw-rw-r-- root/root      2630 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/qkeysequencewidget/doc/html/license.html
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/qlitehtml/
+-rw-rw-r-- root/root     36363 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/qlitehtml/LICENSE.GPL3-EXCEPT
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/qlitehtml/src/
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/qlitehtml/src/3rdparty/
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/qlitehtml/src/3rdparty/litehtml/
+-rw-rw-r-- root/root      1507 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/qlitehtml/src/3rdparty/litehtml/LICENSE
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/qlitehtml/src/3rdparty/litehtml/src/
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/qlitehtml/src/3rdparty/litehtml/src/gumbo/
+-rw-rw-r-- root/root     11358 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/qlitehtml/src/3rdparty/litehtml/src/gumbo/LICENSE
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/qlitehtml/src/3rdparty/litehtml/xxd/
+-rw-rw-r-- root/root     18092 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/qlitehtml/src/3rdparty/litehtml/xxd/LICENSE
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/qmarkdowntextedit/
+-rw-rw-r-- root/root      1112 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/qmarkdowntextedit/LICENSE
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/qtcsv/
+-rw-rw-r-- root/root      1115 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/qtcsv/LICENSE
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/qttoolbareditor/
+-rw-rw-r-- root/root      7651 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/qttoolbareditor/COPYING
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/singleapplication/
+-rw-rw-r-- root/root      1178 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/singleapplication/LICENSE
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/sonnet/
+-rw-rw-r-- root/root     26527 2026-12-12 23:55 ./usr/share/doc/qownnotes-team/third-party/src/libraries/sonnet/COPYING.LIB
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/icons/
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/icons/hicolor/
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/icons/hicolor/128x128/
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/icons/hicolor/128x128/apps/
+-rw-rw-r-- root/root      5484 2026-11-17 12:28 ./usr/share/icons/hicolor/128x128/apps/QOwnNotes.png
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/icons/hicolor/16x16/
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/icons/hicolor/16x16/apps/
+-rw-rw-r-- root/root       680 2026-11-17 12:28 ./usr/share/icons/hicolor/16x16/apps/QOwnNotes.png
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/icons/hicolor/24x24/
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/icons/hicolor/24x24/apps/
+-rw-rw-r-- root/root      1092 2026-11-17 12:28 ./usr/share/icons/hicolor/24x24/apps/QOwnNotes.png
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/icons/hicolor/256x256/
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/icons/hicolor/256x256/apps/
+-rw-rw-r-- root/root     11364 2026-11-17 12:28 ./usr/share/icons/hicolor/256x256/apps/QOwnNotes.png
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/icons/hicolor/32x32/
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/icons/hicolor/32x32/apps/
+-rw-rw-r-- root/root      1440 2026-11-17 12:28 ./usr/share/icons/hicolor/32x32/apps/QOwnNotes.png
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/icons/hicolor/48x48/
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/icons/hicolor/48x48/apps/
+-rw-rw-r-- root/root      2047 2026-11-17 12:28 ./usr/share/icons/hicolor/48x48/apps/QOwnNotes.png
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/icons/hicolor/512x512/
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/icons/hicolor/512x512/apps/
+-rw-rw-r-- root/root     24282 2026-11-17 12:28 ./usr/share/icons/hicolor/512x512/apps/QOwnNotes.png
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/icons/hicolor/64x64/
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/icons/hicolor/64x64/apps/
+-rw-rw-r-- root/root      2664 2026-11-17 12:28 ./usr/share/icons/hicolor/64x64/apps/QOwnNotes.png
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/icons/hicolor/96x96/
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/icons/hicolor/96x96/apps/
+-rw-rw-r-- root/root      4107 2026-11-17 12:28 ./usr/share/icons/hicolor/96x96/apps/QOwnNotes.png
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/icons/hicolor/scalable/
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/icons/hicolor/scalable/apps/
+-rw-rw-r-- root/root      1183 2026-11-17 12:28 ./usr/share/icons/hicolor/scalable/apps/QOwnNotes.svg
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/qt5/
+drwxrwxr-x root/root         0 2026-12-12 23:55 ./usr/share/qt5/translations/
+-rw-r--r-- root/root    279465 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_ar.qm
+-rw-r--r-- root/root    284682 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_bg.qm
+-rw-r--r-- root/root    270886 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_bn.qm
+-rw-r--r-- root/root    277877 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_bs.qm
+-rw-r--r-- root/root    281188 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_ca.qm
+-rw-r--r-- root/root    279629 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_ceb.qm
+-rw-r--r-- root/root    278150 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_cs.qm
+-rw-r--r-- root/root    266546 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_da.qm
+-rw-r--r-- root/root    287086 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_de.qm
+-rw-r--r-- root/root    298778 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_el.qm
+-rw-r--r-- root/root      1585 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_en.qm
+-rw-r--r-- root/root    287702 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_es.qm
+-rw-r--r-- root/root    267658 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_et.qm
+-rw-r--r-- root/root    274092 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_eu.qm
+-rw-r--r-- root/root    263445 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_fa.qm
+-rw-r--r-- root/root    272480 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_fi.qm
+-rw-r--r-- root/root    281174 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_fil.qm
+-rw-r--r-- root/root    295844 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_fr.qm
+-rw-r--r-- root/root    285047 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_ga.qm
+-rw-r--r-- root/root    277578 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_gl.qm
+-rw-r--r-- root/root    273692 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_ha.qm
+-rw-r--r-- root/root    248956 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_he.qm
+-rw-r--r-- root/root    268256 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_hi.qm
+-rw-r--r-- root/root    262895 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_hil.qm
+-rw-r--r-- root/root    280121 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_hr.qm
+-rw-r--r-- root/root    273539 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_hu.qm
+-rw-r--r-- root/root    268225 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_id.qm
+-rw-r--r-- root/root    270133 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_is.qm
+-rw-r--r-- root/root    287906 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_it.qm
+-rw-r--r-- root/root    216165 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_ja.qm
+-rw-r--r-- root/root    260514 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_km.qm
+-rw-r--r-- root/root    207269 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_ko.qm
+-rw-r--r-- root/root    272522 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_ku.qm
+-rw-r--r-- root/root    280688 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_lt.qm
+-rw-r--r-- root/root    278668 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_lv.qm
+-rw-r--r-- root/root    273443 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_mi.qm
+-rw-r--r-- root/root    281709 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_mk.qm
+-rw-r--r-- root/root    266137 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_ms.qm
+-rw-r--r-- root/root    281272 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_nl.qm
+-rw-r--r-- root/root    266756 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_no.qm
+-rw-r--r-- root/root    264508 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_pa.qm
+-rw-r--r-- root/root    282728 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_pl.qm
+-rw-r--r-- root/root    280422 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_pt_BR.qm
+-rw-r--r-- root/root    280184 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_pt_PT.qm
+-rw-r--r-- root/root    283075 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_ro.qm
+-rw-r--r-- root/root    282669 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_ru.qm
+-rw-r--r-- root/root    268578 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_si.qm
+-rw-r--r-- root/root    277414 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_sk.qm
+-rw-r--r-- root/root    282319 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_sl.qm
+-rw-r--r-- root/root    272844 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_sn.qm
+-rw-r--r-- root/root    281040 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_sq.qm
+-rw-r--r-- root/root    276267 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_sr.qm
+-rw-r--r-- root/root    270060 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_sv.qm
+-rw-r--r-- root/root    255111 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_th.qm
+-rw-r--r-- root/root    272948 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_tl.qm
+-rw-r--r-- root/root    265593 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_tr.qm
+-rw-r--r-- root/root    279421 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_uk.qm
+-rw-r--r-- root/root    269416 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_ur.qm
+-rw-r--r-- root/root    280966 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_uz.qm
+-rw-r--r-- root/root    278332 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_xh.qm
+-rw-r--r-- root/root    274896 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_yi.qm
+-rw-r--r-- root/root    191181 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_zh_CN.qm
+-rw-r--r-- root/root    201603 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_zh_TW.qm
+-rw-r--r-- root/root    279434 2026-12-12 23:48 ./usr/share/qt5/translations/QOwnNotes_zu.qm
+	linux-vdso.so.1 (0x00007ffeb06c4000)
+	libaspell.so.15 => /lib/x86_64-linux-gnu/libaspell.so.15 (0x00007f473efd2000)
+	libX11.so.6 => /lib/x86_64-linux-gnu/libX11.so.6 (0x00007f473ee95000)
+	libQt5PrintSupport.so.5 => /lib/x86_64-linux-gnu/libQt5PrintSupport.so.5 (0x00007f473ee1c000)
+	libQt5Widgets.so.5 => /lib/x86_64-linux-gnu/libQt5Widgets.so.5 (0x00007f473e781000)
+	libQt5X11Extras.so.5 => /lib/x86_64-linux-gnu/libQt5X11Extras.so.5 (0x00007f473e77a000)
+	libQt5Gui.so.5 => /lib/x86_64-linux-gnu/libQt5Gui.so.5 (0x00007f473e18f000)
+	libQt5Sql.so.5 => /lib/x86_64-linux-gnu/libQt5Sql.so.5 (0x00007f473e13f000)
+	libQt5Qml.so.5 => /lib/x86_64-linux-gnu/libQt5Qml.so.5 (0x00007f473dc60000)
+	libQt5WebSockets.so.5 => /lib/x86_64-linux-gnu/libQt5WebSockets.so.5 (0x00007f473dc29000)
+	libQt5Network.so.5 => /lib/x86_64-linux-gnu/libQt5Network.so.5 (0x00007f473da68000)
+	libQt5Xml.so.5 => /lib/x86_64-linux-gnu/libQt5Xml.so.5 (0x00007f473da26000)
+	libQt5Core.so.5 => /lib/x86_64-linux-gnu/libQt5Core.so.5 (0x00007f473d4dd000)
+	libpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x00007f473d4b8000)
+	libstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007f473d2d6000)
+	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007f473d187000)
+	libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007f473d16c000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007f473cf7a000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007f473f8e0000)
+	libdl.so.2 => /lib/x86_64-linux-gnu/libdl.so.2 (0x00007f473cf74000)
+	libxcb.so.1 => /lib/x86_64-linux-gnu/libxcb.so.1 (0x00007f473cf48000)
+	libGL.so.1 => /lib/x86_64-linux-gnu/libGL.so.1 (0x00007f473cec0000)
+	libpng16.so.16 => /lib/x86_64-linux-gnu/libpng16.so.16 (0x00007f473ce88000)
+	libz.so.1 => /lib/x86_64-linux-gnu/libz.so.1 (0x00007f473ce6c000)
+	libharfbuzz.so.0 => /lib/x86_64-linux-gnu/libharfbuzz.so.0 (0x00007f473cd68000)
+	libicui18n.so.66 => /lib/x86_64-linux-gnu/libicui18n.so.66 (0x00007f473ca67000)
+	libicuuc.so.66 => /lib/x86_64-linux-gnu/libicuuc.so.66 (0x00007f473c881000)
+	libpcre2-16.so.0 => /lib/x86_64-linux-gnu/libpcre2-16.so.0 (0x00007f473c7fd000)
+	libdouble-conversion.so.3 => /lib/x86_64-linux-gnu/libdouble-conversion.so.3 (0x00007f473c7e7000)
+	libglib-2.0.so.0 => /lib/x86_64-linux-gnu/libglib-2.0.so.0 (0x00007f473c6bd000)
+	libXau.so.6 => /lib/x86_64-linux-gnu/libXau.so.6 (0x00007f473c6b5000)
+	libXdmcp.so.6 => /lib/x86_64-linux-gnu/libXdmcp.so.6 (0x00007f473c6ad000)
+	libGLdispatch.so.0 => /lib/x86_64-linux-gnu/libGLdispatch.so.0 (0x00007f473c5f5000)
+	libGLX.so.0 => /lib/x86_64-linux-gnu/libGLX.so.0 (0x00007f473c5c1000)
+	libfreetype.so.6 => /lib/x86_64-linux-gnu/libfreetype.so.6 (0x00007f473c502000)
+	libgraphite2.so.3 => /lib/x86_64-linux-gnu/libgraphite2.so.3 (0x00007f473c4d5000)
+	libicudata.so.66 => /lib/x86_64-linux-gnu/libicudata.so.66 (0x00007f473aa12000)
+	libpcre.so.3 => /lib/x86_64-linux-gnu/libpcre.so.3 (0x00007f473a99f000)
+	libbsd.so.0 => /lib/x86_64-linux-gnu/libbsd.so.0 (0x00007f473a985000)
+120f35f8bd7300052a207310da99052bc66fc98559ae057d09bd6218fe5d16f8  /media/sf_finalterm/QOwnNotes-Team/packages/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/qownnotes-team_24.12.7+team3_amd64.deb
+
+PACKAGE CREATED AND INSPECTED: /media/sf_finalterm/QOwnNotes-Team/packages/qownnotes-acceptance-26DvZqTf/package-84yhW4zT/qownnotes-team_24.12.7+team3_amd64.deb
+GUI and install/remove/reinstall acceptance remain required.
+
+PACKAGE_RESULT=0
+PACKAGE_WORK_DIR=/home/phanthihau/qownnotes-acceptance-26DvZqTf/package-84yhW4zT
+LOG=/media/sf_finalterm/QOwnNotes-Team/reports/acceptance/qownnotes-acceptance-26DvZqTf-package-84yhW4zT.log

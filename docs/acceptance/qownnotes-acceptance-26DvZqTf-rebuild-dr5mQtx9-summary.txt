@@ -1,0 +1,10 @@
+Excerpt of local full log: reports/acceptance/qownnotes-acceptance-26DvZqTf-rebuild-dr5mQtx9.log
+Full-log SHA256: 1916eae45668fe667f5f43b31d47e94bb4c34643b85c64255f7569205b69ce2b
+
+SOURCE_COMMIT=bbf5aefc0f41f1002eeba3ba77e08246c89ff0b5
+3267a5a86b99e6883b09a0e63f99a63878ca5a83c7a13cfdbb391c12ce91b513  /home/phanthihau/qownnotes-acceptance-26DvZqTf/candidate.patch
+OK: 735 static file inputs, 18 qmake projects, 10 resources; no gitlinks.
+QOwnNotes 24.12.7
+REBUILD PASSED. The subfolder regression still needs a GUI retest.
+REBUILD_RESULT=0
+REBUILD_WORK_DIR=/home/phanthihau/qownnotes-acceptance-26DvZqTf/rebuild-dr5mQtx9

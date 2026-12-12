@@ -4544,8 +4544,10 @@ void MainWindow::setCurrentNoteText(QString text) {
  */
 void MainWindow::createNewNote(QString name, QString text, CreateNewNoteOptions options) {
     const QString extension = Note::defaultNoteFileExtension();
-    auto *f =
-        new QFile(this->notesPath + QDir::separator() + name + QStringLiteral(".") + extension);
+    // Match the folder used by jumpToNoteOrCreateNew below. A note with the
+    // same name in the root must not rename a new note in another subfolder.
+    const QDir noteDirectory(NoteSubFolder::activeNoteSubFolder().fullPath());
+    auto *f = new QFile(noteDirectory.filePath(name + QStringLiteral(".") + extension));
     const bool useNameAsHeadline = options.testFlag(CreateNewNoteOption::UseNameAsHeadline);
 
     // change the name and headline if note exists

@@ -1,15 +1,18 @@
 # QOwnNotes Team — đồ án Linux và mã nguồn mở
 
 Tùy biến QOwnNotes v24.12.7 trên Ubuntu 20.04, Qt 5.12.8, GCC 9.4.
-Mã nền đã build thành công trên VM 4 GB RAM, 2 CPU.
-Các tính năng custom là nhiệm vụ cần triển khai, chưa được coi là hoàn thành.
+Bản bàn giao `24.12.7+team3` đã build, đóng gói, nâng cấp, gỡ/cài lại và mở từ launcher trên VM Ubuntu. Bộ đếm và mẫu ghi chú đã qua các ca nghiệm thu được ghi trong biên bản; lỗi tên mẫu trong thư mục con đã sửa.
+Gói cũng đã qua kiểm tra dependency, khởi động offscreen bằng cấu hình mới tiếng Anh và gỡ/cài lại trong container Ubuntu 20.04 sạch, không có GCC/G++/qmake.
+
+- [Bản bàn giao team3 và phạm vi nghiệm thu](docs/BAN_GIAO_TEAM3.md)
+- [Biên bản và bằng chứng nghiệm thu](docs/NGHIEM_THU_2026-12-12.md)
 
 | Người | Phụ trách | Nhánh |
 |---|---|---|
 | 1 — PhanHau06 | Môi trường, Git, tích hợp, `.deb` | `chore/*`, `docs/*` |
 | 2 | Đếm từ, ký tự, thời gian đọc | `feature/wordcount` |
 | 3 | Mẫu ghi chú | `feature/template` |
-| 4 | Branding, theme, tiếng Việt | `feature/branding` |
+| 4 | Branding, theme, icon và mặc định tiếng Anh | `feature/branding`, `feature/team-icons` |
 
 - [Phân công chi tiết](PHAN_CONG.md)
 - [Môi trường và build](BUILD.md)

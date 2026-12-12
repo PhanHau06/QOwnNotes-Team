@@ -1,5 +1,7 @@
 # Phân công hoàn thiện QOwnNotes Team
 
+> Cập nhật 13/12/2026: đã có bản bàn giao team3, sửa lỗi thư mục con và kiểm tra dependency trên Ubuntu container sạch cùng vòng đời gói trên VM. Xem [bản bàn giao](BAN_GIAO_TEAM3.md) và [biên bản](NGHIEM_THU_2026-12-12.md). Checklist ngày 10/11 dưới đây được giữ làm lịch sử phân công, không dùng để suy trạng thái hoàn thành hiện tại.
+
 **Cập nhật:** 10/11/2026  
 **Nhánh tích hợp đã kiểm tra:** `dev`, commit `ceaaa2782`  
 **Yêu cầu của giảng viên:** giao diện nghiệm thu bằng tiếng Anh.

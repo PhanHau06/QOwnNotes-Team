@@ -1,5 +1,29 @@
 # Build trên Ubuntu 20.04
 
+## Bản bàn giao hiện tại — team3, 13/12/2026
+
+- Nguồn nền QOwnNotes 24.12.7, Qt 5.12.8, GCC 9.4, amd64.
+- Build và rebuild bản sửa tên mẫu trong thư mục con đã đạt. Gói `24.12.7+team3` đã cài, nâng cấp, gỡ/cài lại và mở qua launcher trên VM Ubuntu 20.04.4.
+- Dependency và khởi động cấu hình mới tiếng Anh đã đạt trên container Ubuntu 20.04 sạch, không có toolchain. Kiểm thử GUI tương tác thực hiện trên VM; container không thay thế desktop VM.
+- Xem [bản bàn giao](docs/BAN_GIAO_TEAM3.md) và [biên bản](docs/NGHIEM_THU_2026-12-12.md). Các kết quả team1/baseline ở phần sau là lịch sử.
+
+Build bản nguồn đã clone theo hướng dẫn bên dưới:
+
+```bash
+bash scripts/setup-ubuntu.sh
+BUILD_DIR="$HOME/build-qownnotes-team3" JOBS=1 bash scripts/build.sh
+```
+
+Đóng gói vào staging mới, tránh dùng lại file từ bản trước:
+
+```bash
+package_run=$(mktemp -d "$HOME/qownnotes-package-XXXXXXXX")
+make -C "$HOME/build-qownnotes-team3" INSTALL_ROOT="$package_run/stage" install
+STAGE_DIR="$package_run/stage" META_DIR="$package_run/meta" OUTPUT_DIR="$package_run/packages" bash scripts/package-deb.sh
+```
+
+Mặc định version gói là `24.12.7+team3`, Maintainer là `QOwnNotes Team`, không yêu cầu email cá nhân. Đọc kế hoạch APT khi cài vì gói xung đột/thay thế package `qownnotes` upstream.
+
 ## Môi trường
 
 - Ubuntu 20.04 x86_64; GCC 9.4; qmake/lrelease Qt 5.12.8.
@@ -26,10 +50,10 @@ mkdir -p ~/finalterm
 cd ~/finalterm
 git clone --branch dev https://github.com/PhanHau06/QOwnNotes-Team.git
 cd QOwnNotes-Team
-git switch feature/wordcount
+# Giữ nhánh dev để build bản tích hợp bàn giao.
 ```
 
-Thay nhánh bằng `feature/template` hoặc `feature/branding` theo nhiệm vụ.
+Chỉ đổi sang nhánh tính năng khi tiếp tục phát triển riêng; bản tích hợp dùng dev.
 Nếu clone trước lần làm lại lịch sử, giữ riêng code đã sửa rồi clone mới.
 Nguồn thư viện đã nhập trực tiếp; không cần tải submodule.
 

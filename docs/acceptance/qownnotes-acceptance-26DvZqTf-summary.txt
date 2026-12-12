@@ -1,0 +1,16 @@
+Excerpt of local full log: reports/acceptance/qownnotes-acceptance-26DvZqTf.log
+Full-log SHA256: 05633da7f80f6c620d6628183ea71e3de9239df692438d2edc4f2abd55509da2
+
+UTC: 2026-12-12T14:13:26+00:00
+NAME="Ubuntu"
+VERSION="20.04.4 LTS (Focal Fossa)"
+x86_64
+5.12.8
+g++ (Ubuntu 9.4.0-1ubuntu1~20.04.2) 9.4.0
+SOURCE_COMMIT=bbf5aefc0f41f1002eeba3ba77e08246c89ff0b5
+a31bb22a3c5aec377c34a744c61644656e6c8996fdd8183ef57b76be7aa4c9f8  /home/phanthihau/qownnotes-acceptance-26DvZqTf/candidate.patch
+OK: 735 static file inputs, 18 qmake projects, 10 resources; no gitlinks.
+QOwnNotes 24.12.7
+BUILD PASSED. GUI and package acceptance are still required.
+RESULT=0
+WORK_DIR=/home/phanthihau/qownnotes-acceptance-26DvZqTf

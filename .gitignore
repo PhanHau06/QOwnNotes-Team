@@ -34,3 +34,7 @@ __pycache__/
 *.deb
 /.qownnotes-source
 
+# Generated acceptance logs/fixtures; curated evidence lives in docs/acceptance.
+/reports/acceptance/
+/reports/acceptance-fixtures/
+
