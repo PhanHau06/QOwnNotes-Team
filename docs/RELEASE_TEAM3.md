@@ -16,8 +16,10 @@ Ubuntu 20.04 amd64 course-project delivery based on QOwnNotes 24.12.7.
 
 ## Package
 
-File: `qownnotes-team_24.12.7+team3_amd64.deb`  
-Size: 4,434,860 bytes  
+File: `qownnotes-team_24.12.7+team3_amd64.deb`
+
+Size: 4,434,860 bytes
+
 SHA256: `120f35f8bd7300052a207310da99052bc66fc98559ae057d09bd6218fe5d16f8`
 
 ```bash

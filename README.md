@@ -4,6 +4,8 @@ Tùy biến QOwnNotes v24.12.7 trên Ubuntu 20.04, Qt 5.12.8, GCC 9.4.
 Bản bàn giao `24.12.7+team3` đã build, đóng gói, nâng cấp, gỡ/cài lại và mở từ launcher trên VM Ubuntu. Bộ đếm và mẫu ghi chú đã qua các ca nghiệm thu được ghi trong biên bản; lỗi tên mẫu trong thư mục con đã sửa.
 Gói cũng đã qua kiểm tra dependency, khởi động offscreen bằng cấu hình mới tiếng Anh và gỡ/cài lại trong container Ubuntu 20.04 sạch, không có GCC/G++/qmake.
 
+**Tải bản bàn giao:** [Release v24.12.7-team3](https://github.com/PhanHau06/QOwnNotes-Team/releases/tag/v24.12.7-team3), kèm gói `.deb` amd64 đã nghiệm thu.
+
 - [Bản bàn giao team3 và phạm vi nghiệm thu](docs/BAN_GIAO_TEAM3.md)
 - [Biên bản và bằng chứng nghiệm thu](docs/NGHIEM_THU_2026-12-12.md)
 

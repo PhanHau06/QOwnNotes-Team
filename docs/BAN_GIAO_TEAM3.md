@@ -4,6 +4,8 @@ Ngày chốt: 13/12/2026. Giai đoạn tiếp theo: hoàn thiện slide và báo
 
 Git đã đồng bộ `main`, `dev` và `codex/final-acceptance` tại mốc `19ed7d6` (bao gồm merge lịch sử main/dev). Các cập nhật tài liệu bàn giao sau mốc này không thay đổi nguồn ứng dụng hay gói đã kiểm thử.
 
+Tag phát hành: `v24.12.7-team3`, trỏ tới commit `d80c165`. [Release và gói cài](https://github.com/PhanHau06/QOwnNotes-Team/releases/tag/v24.12.7-team3) đã đăng thành công; digest SHA256 của asset GitHub khớp gói nghiệm thu. Phần kỹ thuật đã chốt theo phạm vi trong tài liệu này.
+
 ## Sản phẩm
 
 - Ứng dụng tùy biến từ QOwnNotes 24.12.7: bộ đếm ký tự/từ/dòng, thời gian đọc, ba mẫu Meeting/To-do/Journal, nhận diện nhóm và mặc định tiếng Anh.
