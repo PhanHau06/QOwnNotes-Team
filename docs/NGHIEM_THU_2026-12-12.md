@@ -147,3 +147,5 @@ Không ghi “100%” hoặc “đã phát hành” trước khi hoàn thành c�
 ## Chốt phạm vi kỹ thuật ngày 13/12/2026
 
 Các câu “chưa chạy” trong phần diễn tiến phía trên ghi trạng thái tại thời điểm thực hiện. Bảng kết quả đầu tài liệu và bản bàn giao team3 là kết luận hiện tại. Đã bổ sung kiểm tra container sạch, nội dung mẫu qua restart và chỉnh sửa/Undo ghi chú dài. Không còn lỗi đã phát hiện nào chưa sửa trong phạm vi này. Không thêm tính năng mới; công việc tiếp theo tập trung slide và báo cáo. Tray theo desktop, hiệu năng benchmark và thử mọi distro không thuộc kết quả đã chứng minh.
+
+Code, script và hồ sơ nghiệm thu đã commit/push. Mốc đồng bộ main/dev/codex-final-acceptance là `19ed7d6`, cập nhật atomic fast-forward thành công. Merge không làm đổi cây `src` hoặc script package so với commit team3 `e3b8924`; binary đã thử vẫn là bản nguồn đã nghiệm thu. Các câu “chưa commit/push” ở phần diễn tiến phía trên là trạng thái lịch sử trước khi chốt.

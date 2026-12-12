@@ -2,6 +2,8 @@
 
 Ngày chốt: 13/12/2026. Giai đoạn tiếp theo: hoàn thiện slide và báo cáo, không mở thêm tính năng.
 
+Git đã đồng bộ `main`, `dev` và `codex/final-acceptance` tại mốc `19ed7d6` (bao gồm merge lịch sử main/dev). Các cập nhật tài liệu bàn giao sau mốc này không thay đổi nguồn ứng dụng hay gói đã kiểm thử.
+
 ## Sản phẩm
 
 - Ứng dụng tùy biến từ QOwnNotes 24.12.7: bộ đếm ký tự/từ/dòng, thời gian đọc, ba mẫu Meeting/To-do/Journal, nhận diện nhóm và mặc định tiếng Anh.
