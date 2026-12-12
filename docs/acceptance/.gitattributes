@@ -1,0 +1,2 @@
+# Preserve byte-exact evidence so SHA256SUMS survives Windows/Linux checkouts.
+* -text
